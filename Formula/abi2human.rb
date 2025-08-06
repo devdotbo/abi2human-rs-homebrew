@@ -7,16 +7,16 @@ class Abi2human < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/devdotbo/abi2human-rs/releases/download/v#{version}/abi2human-macos-arm64"
-      sha256 "PLACEHOLDER_SHA256_ARM64"
+      sha256 "8e3d7e929340bda0b4c2e5a03f7e33e8277fa0db8eda47bbe3a8cd0919bbd210"
     else
       url "https://github.com/devdotbo/abi2human-rs/releases/download/v#{version}/abi2human-macos-amd64"
-      sha256 "PLACEHOLDER_SHA256_AMD64"
+      sha256 "ad8581a8a081d74b3dd253c3cc3876593e59346c4132f451e163ebe251f261bb"
     end
   end
 
   on_linux do
     url "https://github.com/devdotbo/abi2human-rs/releases/download/v#{version}/abi2human-linux-amd64"
-    sha256 "PLACEHOLDER_SHA256_LINUX"
+    sha256 "e014ab04d5bd03a8545c66681aad0c8079e1e05747ef85e0d08213dc691885d3"
   end
 
   def install
